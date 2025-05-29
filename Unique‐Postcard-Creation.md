@@ -27,7 +27,7 @@ Then I chose the following options:
 - **Would you like to use Tailwind CSS?** → No  
 - **Would you like your code inside a `src/` directory?** → Yes  
 - **Would you like to use App Router? (recommended)** → Yes  
-- **Would you like to use Turbopack for `next dev`?** → Yes  
+- **Would you like to use Turbopack for `next dev`?** → No  
 - **Would you like to customize the import alias (`@/*` by default)?** → No
 
 This created a clean starting point for Unique Postcard, with a `src` directory and support for modern Next.js features.
