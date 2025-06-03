@@ -151,4 +151,4 @@ Den andra versionen planeras att utöka funktionalitet och infrastruktur, men de
 - Automatisk utskrift och leverans via partnerskap med tryckerier och posttjänster.
 
 
-
+👉 [URL till Readme](https://github.com/niklasgolf/unique-postcard/wiki/Projektvision) Tillbaka till förstasidan  
