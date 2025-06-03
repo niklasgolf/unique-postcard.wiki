@@ -131,22 +131,26 @@ Unique Postcard erbjuder unika funktioner som ingen annan app på marknaden har:
 
 ## Teknik
 
-🔧 **Teknik**  
-**Version 1 (de första 10 veckorna)**
+🔧 **Teknik**
 
-- HTML, CSS, JavaScript.
-- Firebase Authentication för användarinloggning och säkerhet.
-- Firestore Database för att lagra användardata och vykortsinformation.
+### **Version 1 (de första 10 veckorna)**  
+Den första versionen av Unique Postcard är byggd med moderna webbutvecklingsverktyg och fokuserar på en snabb, responsiv och modulär upplevelse:
 
-**Version 2 (Efter vecka 10)**
+- **Next.js** (med **React 19**) för en komponentbaserad frontendstruktur.  
+- **CSS Modules** för modulär och isolerad styling av komponenter.  
+- **Firebase Authentication** för inloggning med Google och hantering av användarsessioner.  
+- **Firebase Firestore** som molndatabas för att spara vykort, användardata och realtidsuppdateringar.  
+- **CI/CD**-pipeline med automatiserade tester för att säkra kodkvalitet och leverans.  
 
-- PWA (Progressive Web Application).
-- Grundläggande backend med Node.js och Express.
-- Nginx som webbserver för att hantera trafik och säkerhet.
-- Funktionalitet för videoinspelning och ljudupptagning direkt i webbläsaren.
-- Integration med tredjepartsbetalningstjänster som PayPal och Klarna.
-- Integration med karttjänster för GPS-positionering.
-- QR-kodsgenerering för att skapa unika identifierare för vykorten.
-- Automatisk hantering av utskrift och leverans via partnerskap med tryckerier och posttjänster.
+### **Version 2 (Efter vecka 10)**  
+Den andra versionen planeras att utöka funktionalitet och infrastruktur, men dessa delar är ännu inte implementerade:
+
+- PWA (Progressive Web App)-stöd för installation och offline-användning.  
+- Videoinspelning och ljudupptagning direkt i webbläsaren.  
+- Integration med betalningstjänster som **PayPal** och **Klarna**.  
+- GPS-positionering och karttjänster för att koppla platsdata till vykort.  
+- QR-kodsgenerering för unika identifierare.  
+- Automatisk utskrift och leverans via partnerskap med tryckerier och posttjänster.
+
 
 
