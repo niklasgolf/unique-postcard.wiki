@@ -10,8 +10,12 @@
 
 ## Bakgrund och problembeskrivning
 
-🌍 **Vision**  
-Vår vision är att på ett enkelt, modernt och personligt sätt erbjuda människor möjligheten att skapa och skicka fysiska vykort med en unik och minnesvärd prägel – direkt från sin mobil eller dator. Genom vår app kan användaren inte bara utforma sitt eget vykort med personliga bilder och hälsningar, utan också ge vykortet ett samlarvärde genom flera nyskapande funktioner.
+🌍 **Visionen**  
+
+Visionen är att erbjuda ett enkelt, modernt och personligt sätt för människor att skapa och skicka fysiska vykort med en unik och minnesvärd prägel – direkt från mobil eller dator.  
+
+Genom applikationen får användaren möjlighet att utforma sitt eget vykort med personliga bilder, hälsningar och detaljer som speglar ögonblickets känsla. Med hjälp av innovativa funktioner ges vykorten dessutom ett samlarvärde som lyfter upplevelsen bortom det vanliga – och förenar det digitala med det fysiska på ett helt nytt sätt.
+
 
 🎯 **Problembeskrivning och behov**  
 
