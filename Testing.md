@@ -1,154 +1,90 @@
-✅ Testinstruktion: Unique Postcard – Funktionstest
-Syfte: Säkerställa att vykort kan skapas, sparas, hämtas, tas bort och att funktionaliteten fungerar konsekvent vid inloggning/utloggning.
-
-🧪 Steg-för-steg-test
-1. 🔐 Logga in
-Gå till webbplatsen niklasherrloff.se
-
-
-Klicka på knappen "Sign in with Google".
-
-
-Kontrollera att din e-postadress visas i sidhuvudet (t.ex. unique-postcard | testuser@gmail.com).
-
-
-
-2. 📬 Skapa ett vykort
-På högra sidan i formuläret:
-
-
-Fyll i Recipient: Mormor
-
-
-Fyll i Address: Sundsvägen 12, 392 34 Kalmar
-
-
-Fyll i Message: Hej mormor! Jag hoppas du har det bra!
-
-
-Välj en bild till vykortet, dvs en bild-url
-
-
-Klicka på "Save to Database".
-
-
-
-3. ✅ Verifiera att vykortet sparats
-Gå till sidan "all-postcards" (offentlig feed).
-
-
-Leta upp det vykort du nyss skapade.
-
-
-Kontrollera att följande visas korrekt:
-
-
-Rätt bild
-
-
-Rätt mottagare
-
-
-Rätt adress
-
-
-Rätt meddelande
-
-
-
-4. 🚪 Logga ut
-Gå tillbaka till edit-sidan.
-
-
-Klicka på "Logga ut".
-
-
-Kontrollera att sidhuvudet nu visar: unique-postcard | guest.
-
-
-
-5. 🔍 Kolla vykort som utloggad
-Gå till "all-postcards" igen.
-
-
-Bekräfta att ditt vykort fortfarande visas även om du är utloggad.
-
-
-
-6. 🔄 Logga in igen
-Gå till edit-sidan.
-
-
-Klicka på "Sign in with Google".
-
-
-Kontrollera att din e-postadress visas i sidhuvudet.
-
-
-
-7. 📌 Kontrollera att vykortet finns kvar
-Gå till "all-postcards".
-
-
-Leta upp vykortet du skapade tidigare.
-
-
-Bekräfta att all information (bild, text, mottagare, adress) fortfarande visas korrekt.
-
-
-
-8. 🗑️ Radera vykortet
-Klicka på "Delete"-knappen för just ditt vykort.
-
-
-Bekräfta att en bekräftelsealert visas, klicka på OK.
-
-
-Kontrollera att vykortet försvinner från listan.
-
-
-
-9. 🔄 Verifiera att vykortet är raderat
-Ladda om sidan "all-postcards".
-
-
-Kontrollera att vykortet inte längre finns kvar.
-
-
-
-10. 🚪 Logga ut
-Klicka på "Logga ut".
-
-
-Kontrollera att sidhuvudet visar: guest.
-
-
-
-11. 🔐 Logga in en sista gång
-Logga in igen med samma konto.
-
-
-Gå till "all-postcards".
-
-
-Bekräfta att vykortet fortfarande är borta.
-
-
-
-✅ Testet är godkänt om:
-Vykortet sparas korrekt efter skapande.
-
-
-Det visas som inloggad men inte som utloggad.
-
-
-Det raderas korrekt med bekräftelse.
-
-
-Det inte längre visas efter radering.
-
-
-Alla steg fungerar lika efter utloggning och ny inloggning.
-
-
-
+> 🧪 **Testspecifikation – Unique Postcard**
+
+Testspecifikationen visar hur testningen ska gå till och hur testning genomförs.
+
+### Angreppssätt för testning
+
+- **Testfall baserade på krav:** Systemets funktionalitet testas utifrån specificerade krav.
+- **Negativ testning:** Ej relevant i nuvarande version men planeras i framtida iterationer.
+- **Automatiserad testning:** Inte implementerat i detta projekt, men projektets kod finns tillgänglig här: [GitLab-projektet](https://gitlab.lnu.se/1dv613/student/nh222zn/projects/postcard)
+- **Explorativ testning:** Har tillämpats under utvecklingens gång för att hitta oväntade beteenden.
+- **Användartester:** Genomförs som manuella steg-för-steg-tester enligt nedan.
+
+---
+
+## 🧭 Testplan
+
+I projektet används huvudsakligen **manuella tester**. Testningen fokuserar på funktionella krav från Version 1. Testerna körs i webbläsare via sajten [niklasherrloff.se](https://niklasherrloff.se).
+
+- **Teststrategi:** Manuell systemtestning utifrån användarflöden och krav
+- **Testverktyg:** Webbläsare, Google Auth, Firestore GUI
+- **Testmiljö:** Publik webbapp distribuerad via GitLab Pages, frontend byggd i Next.js/React, backend via Firebase
+
+---
+
+## 🧪 Testsvit – UC1: Hantering av vykort
+
+Testsviten kontrollerar funktioner för att skapa, visa, spara, radera och visa vykort både inloggat och utloggat.
+
+### TC1.1 – Skapa och spara vykort
+- **Referens till krav:** Användaren ska kunna skapa, spara och förhandsgranska vykort.
+- **Indata:**  
+  - Mottagare: Mormor  
+  - Adress: Sundsvägen 12  
+  - Meddelande: "Hej mormor!"  
+  - Bild-URL: valfri
+- **Utdata:** Vykortet visas i offentlig feed med korrekt innehåll
+- **Teststeg:**
+  1. Logga in med Google
+  2. Fyll i formulär med mottagare, adress, meddelande och bild
+  3. Klicka på "Save to Database"
+  4. Gå till "all-postcards" och verifiera att vykortet finns och innehållet stämmer
+
+### TC1.2 – Visa vykort utan inloggning
+- **Referens till krav:** Offentliga vykort ska vara synliga för alla
+- **Indata:** Ingen (utloggad användare)
+- **Utdata:** Samma vykort visas i feed även utloggad
+- **Teststeg:**
+  1. Logga ut
+  2. Gå till "all-postcards"
+  3. Kontrollera att vykortet fortfarande syns
+
+### TC1.3 – Radera vykort
+- **Referens till krav:** Användaren ska kunna ta bort vykort från databasen
+- **Indata:** Klick på "Delete" för det egna vykortet
+- **Utdata:** Vykortet försvinner från feeden
+- **Teststeg:**
+  1. Logga in
+  2. Gå till "all-postcards"
+  3. Klicka på "Delete" för vykortet
+  4. Bekräfta alerten
+  5. Verifiera att vykortet är borta efter omladdning
+
+### TC1.4 – Återinloggning och validering
+- **Referens till krav:** Sessionshantering och datakonsistens efter in-/utloggning
+- **Indata:** Inloggning efter radering
+- **Utdata:** Raderat vykort är fortsatt borta
+- **Teststeg:**
+  1. Logga ut
+  2. Logga in igen
+  3. Gå till "all-postcards"
+  4. Verifiera att vykortet är borta
+
+---
+
+## ✅ Testresultat
+
+| Testfall  | Resultat |
+|-----------|----------|
+| TC1.1     | Godkänt  |
+| TC1.2     | Godkänt  |
+| TC1.3     | Godkänt  |
+| TC1.4     | Godkänt  |
+
+---
+
+## Kommentar
+
+Testningen har fokuserat på krav från Version 1. Funktionerna testade motsvarar användningsfall kring vykortets livscykel: skapa – visa – ta bort – verifiera. Testerna kan enkelt upprepas av oberoende testare med tillgång till webbläsare.
+
+Version 2-funktioner testas ej då de ännu inte är implementerade. Kommande iteration bör inkludera negativ testning och användartester från externa personer.
