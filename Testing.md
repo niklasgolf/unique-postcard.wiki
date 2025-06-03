@@ -88,3 +88,5 @@ Testsviten kontrollerar funktioner för att skapa, visa, spara, radera och visa 
 Testningen har fokuserat på krav från Version 1. Funktionerna testade motsvarar användningsfall kring vykortets livscykel: skapa – visa – ta bort – verifiera. Testerna kan enkelt upprepas av oberoende testare med tillgång till webbläsare.
 
 Version 2-funktioner testas ej då de ännu inte är implementerade. Kommande iteration bör inkludera negativ testning och användartester från externa personer.
+
+👉 [URL till Readme](https://github.com/niklasgolf/unique-postcard) Tillbaka till förstasidan  
