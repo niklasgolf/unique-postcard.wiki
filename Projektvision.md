@@ -132,8 +132,6 @@ Unique Postcard erbjuder unika funktioner som ingen annan app på marknaden har:
 
 ## Teknik
 
-🔧 **Teknik**
-
 ### **Version 1 (de första 10 veckorna)**  
 Den första versionen av Unique Postcard är byggd med moderna webbutvecklingsverktyg och fokuserar på en snabb, responsiv och modulär upplevelse:
 
