@@ -14,11 +14,13 @@
 Vår vision är att på ett enkelt, modernt och personligt sätt erbjuda människor möjligheten att skapa och skicka fysiska vykort med en unik och minnesvärd prägel – direkt från sin mobil eller dator. Genom vår app kan användaren inte bara utforma sitt eget vykort med personliga bilder och hälsningar, utan också ge vykortet ett samlarvärde genom flera nyskapande funktioner.
 
 🎯 **Problembeskrivning och behov**  
-I dagens digitala samhälle är det enkelt att skicka digitala hälsningar, men den personliga känslan och värdet av ett fysiskt vykort har nästan gått förlorad. Samtidigt saknas ett enkelt, modernt och roligt verktyg som låter människor skapa vykort som både är personliga och unika, och som professionellt skrivs ut och levereras som fysiskt vykort till mottagaren.
 
-Projektet **Unique Postcard** är ett uppdrag från kunden **Qu Jian**, bosatt i Stockholm. Qu Jian har tagit fram idén och konceptet för appen och definierat vilka funktioner som ska ingå. Utformningen av applikationen har skett i nära dialog mellan kunden och mig som utvecklare, där jag bidragit med tekniska råd och lösningsförslag för att realisera kundens vision på ett effektivt och hållbart sätt.
+I dagens digitala samhälle är det enkelt att skicka hälsningar via appar och sociala medier, men den personliga känslan och det emotionella värdet av ett fysiskt vykort har nästan försvunnit. Samtidigt saknas ett modernt, enkelt och inspirerande verktyg som låter människor skapa vykort som är både unika och personliga – och som dessutom kan levereras fysiskt till mottagaren.
 
-Vårt projekt syftar till att lösa detta genom att göra vykortsskapandet tillgängligt, kreativt och meningsfullt för alla, utan krångliga appar eller tekniska hinder.
+Projektet **Unique Postcard** har initierats av en kund som tagit fram idén och det övergripande konceptet för appen. Funktionerna har specificerats av kunden, medan design och teknisk implementering har utvecklats i nära samarbete mellan kunden och mig som utvecklare. Jag har bidragit med teknisk expertis, arkitekturval och lösningsförslag för att förverkliga visionen på ett effektivt och hållbart sätt.
+
+Målet med projektet är att erbjuda ett lättanvänt, webbaserat verktyg som gör vykortsskapande tillgängligt, kreativt och meningsfullt – utan krav på installation eller tekniska förkunskaper.
+
 
 ## Användar/mål-grupper
 
