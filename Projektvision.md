@@ -140,7 +140,6 @@ Den första versionen av Unique Postcard är byggd med moderna webbutvecklingsve
 - **CSS Modules** för modulär och isolerad styling av komponenter.  
 - **Firebase Authentication** för inloggning med Google och hantering av användarsessioner.  
 - **Firebase Firestore** som molndatabas för att spara vykort, användardata och realtidsuppdateringar.  
-- **CI/CD**-pipeline med automatiserade tester för att säkra kodkvalitet och leverans.  
 
 ### **Version 2 (Efter vecka 10)**  
 Den andra versionen planeras att utöka funktionalitet och infrastruktur, men dessa delar är ännu inte implementerade:
