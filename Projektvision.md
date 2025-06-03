@@ -6,7 +6,8 @@
 | Användarnamn | nh222zn                                                      |
 | Studieform   | Distans (bor i Kalmar och är ofta på campus)                 |
 | Projektnamn  | Unique Postcard                                              |
-| Tekniker     | PWA, Firebase Authentication, Firestore Database, Node.js, Express, Nginx, QR-kodsgenerering, Tredjepartsbetalningar (PayPal, Klarna), Videoinspelning, Automatisk utskrift och leverans |
+| Tekniker     | Next.js, React 19, CSS Modules, Firebase Authentication, Firestore Database *(planerade: PWA, videoinspelning, betalningstjänster, GPS/karttjänster, QR-koder, automatisk utskrift)* |
+
 
 ## Bakgrund och problembeskrivning
 
