@@ -91,3 +91,6 @@ It is used to:
 
 > 🔐 **Note:** Only `authDomain` and `projectId` are safe to leave visible in documentation.  
 Other keys are hidden here out of good habit, even though they are technically safe in frontend code.
+
+
+👉 [URL till Readme](https://github.com/niklasgolf/unique-postcard) Tillbaka till förstasidan  
