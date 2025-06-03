@@ -87,23 +87,41 @@ Unique Postcard erbjuder unika funktioner som ingen annan app på marknaden har:
 - Felaktiga funktionsanrop ska tas bort så att ingen kod blockerar vykortsfunktionalitet.  
   ✅ *Genomfört – identifierade och åtgärdade fel i logik för vykortssparning.*
 
+### ⭐️ Version 2 (Efter vecka 10)
 
+- Möjlighet att spela in video eller ljudklipp som kopplas till vykortet.  
+  ❌ *Ej genomfört – funktionalitet för mediauppladdning saknas ännu.*
 
-⭐️ **Version 2 (Efter vecka 10)**
+- Vykortet skrivs ut i A5-storlek och skickas med fysisk post till korrekt adress.  
+  ❌ *Ej genomfört – fysisk hantering och postintegration ej påbörjad.*
 
-- Möjlighet att spela in video eller ljudklipp som kopplas till vykortet.
-- Vykortet skrivs ut i A5-storlek och skickas med fysisk post till korrekt adress.
-- Möjlighet att skicka samma vykort till flera mottagare.
-- Beställning av fler än fem vykort ger tillgång till ett digitalt album.
-- Användaren ska kunna lägga till väderinformation.
-- QR-kod med exakta GPS-koordinater ska kunna läggas till.
-- Grundläggande backend med Node.js och Express.
-- Nginx som webbserver för att hantera trafik och säkerhet.
-- Funktionalitet för videoinspelning och ljudupptagning direkt i webbläsaren.
-- Integration med tredjepartsbetalningstjänster som PayPal och Klarna.
-- Integration med karttjänster för GPS-positionering.
-- QR-kodsgenerering för att skapa unika identifierare för vykorten.
-- Automatisk hantering av utskrift och leverans via partnerskap med tryckerier och posttjänster.
+- Möjlighet att skicka samma vykort till flera mottagare.  
+  ❌ *Ej genomfört – systemet stödjer endast en mottagare per vykort.*
+
+- Beställning av fler än fem vykort ger tillgång till ett digitalt album.  
+  ❌ *Ej genomfört – funktionalitet för albumhantering saknas.*
+
+- Användaren ska kunna lägga till väderinformation.  
+  ❌ *Ej genomfört – ingen integration med vädertjänst ännu.*
+
+- QR-kod med exakta GPS-koordinater ska kunna läggas till.  
+  ❌ *Ej genomfört – GPS och QR-kod saknas.*
+
+- Funktionalitet för videoinspelning och ljudupptagning direkt i webbläsaren.  
+  ❌ *Ej genomfört – inspelningsfunktion via webbläsare ännu inte implementerad.*
+
+- Integration med tredjepartsbetalningstjänster som PayPal och Klarna.  
+  ❌ *Ej genomfört – ingen betalningsintegration finns i nuläget.*
+
+- Integration med karttjänster för GPS-positionering.  
+  ❌ *Ej genomfört – kartbaserad platsinformation saknas.*
+
+- QR-kodsgenerering för att skapa unika identifierare för vykorten.  
+  ❌ *Ej genomfört – ingen QR-kodgenerering i nuvarande version.*
+
+- Automatisk hantering av utskrift och leverans via partnerskap med tryckerier och posttjänster.  
+  ❌ *Ej genomfört – inget samarbete med tryckeri/post ännu etablerat.*
+
 
 ## Teknik
 
